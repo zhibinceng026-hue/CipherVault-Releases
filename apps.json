@@ -15,13 +15,22 @@
                      "localizedDescription":  "CipherVault 是一款支持本地零知识加密与 WebDAV 加密同步的密码管理器，支持密码、银行卡、安全笔记与生物识别解锁。",
                      "iconURL":  "https://zhibinceng026-hue.github.io/CipherVault-Releases/icon.png",
                      "tintColor":  "#EC4899",
-                     "version":  "1.2.3",
-                     "buildVersion":  "14",
+                     "version":  "1.2.4",
+                     "buildVersion":  "15",
                      "versionDate":  "2026-11-30",
-                     "versionDescription":  "1. 移除切后台模糊与黑色遮罩\n2. 设置页新增「检查更新」与全能签软件源一键更新支持",
-                     "downloadURL":  "https://github.com/zhibinceng026-hue/CipherVault-Releases/releases/download/v1.2.3-build14/CipherVault.ipa",
-                     "size":  1027761,
+                     "versionDescription":  "1. 统一更新弹窗为暗色主题样式\n2. 将「检查更新」按钮移至设置页右上角\n3. 修复版本号读取未随打包递增的问题",
+                     "downloadURL":  "https://github.com/zhibinceng026-hue/CipherVault-Releases/releases/download/v1.2.4-build15/CipherVault.ipa",
+                     "size":  1041971,
                      "versions":  [
+                                      {
+                                          "version":  "1.2.4",
+                                          "buildVersion":  "15",
+                                          "date":  "2026-11-30",
+                                          "localizedDescription":  "1. 统一更新弹窗为暗色主题样式\n2. 将「检查更新」按钮移至设置页右上角\n3. 修复版本号读取未随打包递增的问题",
+                                          "downloadURL":  "https://github.com/zhibinceng026-hue/CipherVault-Releases/releases/download/v1.2.4-build15/CipherVault.ipa",
+                                          "size":  1041971,
+                                          "minOSVersion":  "16.0"
+                                      },
                                       {
                                           "version":  "1.2.3",
                                           "buildVersion":  "14",
