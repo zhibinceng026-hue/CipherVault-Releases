@@ -1,0 +1,49 @@
+{
+    "name":  "CipherVault 软件源",
+    "identifier":  "com.ciphervault.source",
+    "subtitle":  "CipherVault iOS 官方自动更新源",
+    "description":  "CipherVault iOS 密码管理器官方发布源（兼容全能签、轻松签、AltStore、SideStore、Feather）。",
+    "iconURL":  "https://zhibinceng026-hue.github.io/CipherVault-Releases/icon.png",
+    "website":  "https://zhibinceng026-hue.github.io/CipherVault-Releases/",
+    "tintColor":  "#EC4899",
+    "apps":  [
+                 {
+                     "name":  "CipherVault",
+                     "bundleIdentifier":  "com.ciphervault.ios",
+                     "developerName":  "CipherVault",
+                     "subtitle":  "端到端加密密码管理器",
+                     "localizedDescription":  "CipherVault 是一款支持本地零知识加密与 WebDAV 加密同步的密码管理器，支持密码、银行卡、安全笔记与生物识别解锁。",
+                     "iconURL":  "https://zhibinceng026-hue.github.io/CipherVault-Releases/icon.png",
+                     "tintColor":  "#EC4899",
+                     "version":  "1.2.2",
+                     "buildVersion":  "13",
+                     "versionDate":  "2026-11-30",
+                     "versionDescription":  "1. 移除切后台时的模糊与黑色遮罩\\n2. 保留后台自动锁定宽限期与导航状态",
+                     "downloadURL":  "https://github.com/zhibinceng026-hue/CipherVault-Releases/releases/download/v1.2.2-build13/CipherVault.ipa",
+                     "size":  993509,
+                     "versions":  [
+                                      {
+                                          "version":  "1.2.2",
+                                          "buildVersion":  "13",
+                                          "date":  "2026-11-30",
+                                          "localizedDescription":  "1. 移除切后台时的模糊与黑色遮罩\\n2. 保留后台自动锁定宽限期与导航状态",
+                                          "downloadURL":  "https://github.com/zhibinceng026-hue/CipherVault-Releases/releases/download/v1.2.2-build13/CipherVault.ipa",
+                                          "size":  993509,
+                                          "minOSVersion":  "16.0"
+                                      }
+                                  ],
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+                                                            "NSFaceIDUsageDescription":  "使用面容 ID 解锁密码保险箱",
+                                                            "NSCameraUsageDescription":  "扫描银行卡以自动填充卡片信息"
+                                                        }
+                                        }
+                 }
+             ],
+    "news":  [
+
+             ]
+}
